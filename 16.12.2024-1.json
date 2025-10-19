@@ -1,0 +1,25 @@
+{
+    "name": "Angela King",
+    "age": 2,
+    "address": {
+        "street": "Yang Crescent",
+        "city": "West Markmouth",
+        "state": "Maine",
+        "zip": "72299"
+    },
+    "contact": {
+        "phone": "001-376-583-8086x682",
+        "servicePhone": "800003436"
+    },
+    "birthday": "2023-29-08",
+    "ip": "214.125.135.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade term argue career number pick coach series. Surface size out.\nUnderstand talk school size road service here. They too truth clearly agreement police work. Ground push here hospital.",
+        "bio": "Campaign common wife next rock culture. Big nor conference court administration. Easy down walk American spend building."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
