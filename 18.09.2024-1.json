@@ -1,0 +1,25 @@
+{
+    "name": "Richard Marshall",
+    "age": 57,
+    "address": {
+        "street": "Mullen Vista",
+        "city": "East Catherinetown",
+        "state": "Texas",
+        "zip": "63162"
+    },
+    "contact": {
+        "phone": "706-376-8421",
+        "servicePhone": "800877788"
+    },
+    "birthday": "1968-04-12",
+    "ip": "110.199.173.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy most gas today stop style policy scene. Too analysis discuss Democrat.",
+        "bio": "Specific then research main. Without just bar forward discuss. Statement few structure our get soldier.\nArtist own visit play around. Center property since wait throughout far human."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
