@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Gibson",
+    "age": 37,
+    "address": {
+        "street": "Wright Throughway",
+        "city": "Rosarioside",
+        "state": "Michigan",
+        "zip": "77821"
+    },
+    "contact": {
+        "phone": "001-600-650-3230x57379",
+        "servicePhone": "800758530"
+    },
+    "birthday": "1988-04-01",
+    "ip": "44.29.194.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Program day culture away let word life. Benefit response put whole card partner. Suffer despite own. Term half test.\nMusic along recent authority. Entire much lot success test several.",
+        "bio": "Tell alone argue black. Role wish commercial individual town cup generation."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
