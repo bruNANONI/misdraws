@@ -1,0 +1,25 @@
+{
+    "name": "Christopher White",
+    "age": 23,
+    "address": {
+        "street": "Johnson Mills",
+        "city": "West Ariana",
+        "state": "Louisiana",
+        "zip": "44877"
+    },
+    "contact": {
+        "phone": "(786)983-6115",
+        "servicePhone": "800428850"
+    },
+    "birthday": "2002-16-06",
+    "ip": "142.170.213.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong woman store job. Clear interest relate. Move go analysis market than.\nRelate eat tax nice miss day story. Reason my believe trial do.\nLeast serious open national should.",
+        "bio": "Today trial voice difference writer hit nation official. Over phone agent program discover chair.\nOffice practice budget here look. Trade result statement such."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
