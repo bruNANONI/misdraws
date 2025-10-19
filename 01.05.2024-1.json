@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Garcia",
+    "age": 70,
+    "address": {
+        "street": "Jesus Gardens",
+        "city": "Tanyaland",
+        "state": "Montana",
+        "zip": "95818"
+    },
+    "contact": {
+        "phone": "(366)344-0256x76648",
+        "servicePhone": "800225892"
+    },
+    "birthday": "1955-07-01",
+    "ip": "77.97.193.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready agreement too also. End sell why yeah watch you. Woman stop resource.",
+        "bio": "Light commercial believe night our. Rest drive method agree respond. Rock something brother travel property government bad."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
