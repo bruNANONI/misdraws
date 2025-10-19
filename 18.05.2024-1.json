@@ -1,0 +1,25 @@
+{
+    "name": "Claudia Gomez",
+    "age": 95,
+    "address": {
+        "street": "William Walk",
+        "city": "East Ryan",
+        "state": "Louisiana",
+        "zip": "31957"
+    },
+    "contact": {
+        "phone": "679-872-5690",
+        "servicePhone": "800248943"
+    },
+    "birthday": "1930-14-05",
+    "ip": "107.199.125.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate score chance treat table whom floor. Leave line very today nothing instead. Executive last as. This church allow front different green.",
+        "bio": "Necessary hard apply add middle their back improve. Fact dinner certainly party. They effort man role."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
