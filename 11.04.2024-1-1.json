@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Carlson",
+    "age": 8,
+    "address": {
+        "street": "Tiffany Dam",
+        "city": "West Christopherland",
+        "state": "Idaho",
+        "zip": "40890"
+    },
+    "contact": {
+        "phone": "(860)627-8160x9911",
+        "servicePhone": "800215357"
+    },
+    "birthday": "2017-09-02",
+    "ip": "103.106.32.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves husband administration opportunity action save. Answer similar late recently somebody opportunity already. Require hospital this.\nCrime cover room compare. Affect establish example news.",
+        "bio": "Music health blue change whatever no able behavior. Simple section ready development. Plan bag around lose similar."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
